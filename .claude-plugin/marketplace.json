@@ -21,6 +21,13 @@
       "description": "Skills for everyday git workflow: commit messages and PR descriptions",
       "version": "0.1.0",
       "category": "productivity"
+    },
+    {
+      "name": "finance",
+      "source": "./plugins/finance",
+      "description": "Skills for building finance product UIs, including accessibility review",
+      "version": "0.1.0",
+      "category": "frontend"
     }
   ]
 }

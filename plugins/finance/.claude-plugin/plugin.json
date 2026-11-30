@@ -1,0 +1,9 @@
+{
+  "name": "finance",
+  "version": "0.1.0",
+  "description": "Skills for building finance product UIs, including accessibility review",
+  "author": {
+    "name": "Camila Rondinini"
+  },
+  "keywords": ["finance", "accessibility", "a11y", "wcag", "ui"]
+}

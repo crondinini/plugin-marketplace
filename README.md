@@ -19,6 +19,10 @@ plugins/
     skills/
       commit-message/SKILL.md
       pr-description/SKILL.md
+  finance/
+    .claude-plugin/plugin.json
+    skills/
+      check-access/SKILL.md          # accessibility review: /finance:check-access
 ```
 
 ## Try it locally
@@ -27,6 +31,7 @@ plugins/
 /plugin marketplace add ./path/to/plugin-marketplace
 /plugin install frontend-toolkit@camila-plugins
 /plugin install dev-workflow@camila-plugins
+/plugin install finance@camila-plugins
 ```
 
 Once installed, skills show up as `frontend-toolkit:frontend-design` etc. Claude uses
