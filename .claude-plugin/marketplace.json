@@ -1,0 +1,26 @@
+{
+  "name": "camila-plugins",
+  "owner": {
+    "name": "Camila Rondinini"
+  },
+  "metadata": {
+    "description": "Example marketplace with a few starter plugins and skills",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "frontend-toolkit",
+      "source": "./plugins/frontend-toolkit",
+      "description": "Skills for building frontend UI: design direction and React components",
+      "version": "0.1.0",
+      "category": "frontend"
+    },
+    {
+      "name": "dev-workflow",
+      "source": "./plugins/dev-workflow",
+      "description": "Skills for everyday git workflow: commit messages and PR descriptions",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}

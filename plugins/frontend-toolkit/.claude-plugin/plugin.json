@@ -1,0 +1,9 @@
+{
+  "name": "frontend-toolkit",
+  "version": "0.1.0",
+  "description": "Skills for building frontend UI: design direction and React components",
+  "author": {
+    "name": "Camila Rondinini"
+  },
+  "keywords": ["frontend", "react", "design", "ui"]
+}

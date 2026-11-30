@@ -1,0 +1,9 @@
+{
+  "name": "dev-workflow",
+  "version": "0.1.0",
+  "description": "Skills for everyday git workflow: commit messages and PR descriptions",
+  "author": {
+    "name": "Camila Rondinini"
+  },
+  "keywords": ["git", "commits", "pull-requests"]
+}
